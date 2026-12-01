@@ -41,11 +41,9 @@ GitHub Action, [`.github/workflows/credential-expiry.yml`](../.github/workflows/
 Setup notes:
 - Email arrives only if GitHub → **Settings → Notifications** has email on for
   *Participating / assigned*. (Workflow failures also email you by default.)
-- Optional Telegram from GitHub (run once, paste the values when prompted):
-  ```powershell
-  gh secret set TELEGRAM_BOT_TOKEN
-  gh secret set TELEGRAM_CHAT_ID
-  ```
+- Optional Telegram from GitHub: repo **Settings → Secrets and variables →
+  Actions → New repository secret** → add `TELEGRAM_BOT_TOKEN` and
+  `TELEGRAM_CHAT_ID` (same values as your `.env`).
 - Entries with `"expires": null` are listed as "not tracked" — fill in the Google
   key (creation date + 1 year) and the GitHub PAT (its expiry) when you know them.
 - Run the check locally any time: `./.venv/Scripts/python.exe -m alerting.credential_expiry --no-telegram`.
