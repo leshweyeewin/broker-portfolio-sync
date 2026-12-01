@@ -35,6 +35,9 @@ set to run the daily sync:
 | `MOOMOO_HOST` / `MOOMOO_PORT` | MooMoo (via OpenD) | `127.0.0.1` / `11111` |
 | `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | Alerts | BotFather token + chat ID |
 
+> **Where to get each credential, and how to renew it** (the Longbridge access
+> token expires every ~90 days): see [broker-credentials.md](broker-credentials.md).
+
 ## User setup checklist (cannot be done by the pipeline — §13)
 - [ ] **Longbridge**: developer verification → token (open.longbridge.com)
 - [ ] **Tiger**: RSA keypair + `tiger_id` + account, `license='TBSG'` (developer.itigerup.com)

@@ -29,6 +29,7 @@ This README is the overview. Feature detail lives in [`docs/`](docs/):
 | [Options playbook](docs/options-playbook.md) | The read-only options decision-support layer (payoff, trade plans, credit-spread/iron-condor builder) |
 | [Content pipeline](docs/content-pipeline.md) | The weekly pancherry export + Lemon8 journal producer→consumer flow |
 | [Getting started](docs/getting-started.md) | Prerequisites, install & test, and the user setup checklist |
+| [Broker & service credentials](docs/broker-credentials.md) | Where to get each broker/service key or connection, and **how to renew** (incl. the ~90-day Longbridge token) |
 | [Deployment](DEPLOY.md) | GitHub Actions cron / Cloud Run Job + Scheduler |
 
 ## At a glance
@@ -131,7 +132,9 @@ python -m venv .venv
 > cp1252 will crash on non-ASCII output.
 
 Full setup (broker credentials, service account, secrets) is in
-[docs/getting-started.md](docs/getting-started.md).
+[docs/getting-started.md](docs/getting-started.md). For **where to get each
+credential and how to renew it** (e.g. the ~90-day Longbridge access token), see
+[docs/broker-credentials.md](docs/broker-credentials.md).
 
 ## Repository layout
 
